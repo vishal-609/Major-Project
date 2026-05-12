@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+requests
+scikit-learn
+scipy
+plotly
+python-dotenv
+groq
